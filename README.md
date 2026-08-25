@@ -1,22 +1,8 @@
 # AS_MGR_2026 analysis tools
 
-This repository contains general-purpose commands for reproducible genomic
+This repository contains commands for genomic
 signal analysis, statistical modeling, scientific plots, and vector panel
-assembly. The commands are intentionally independent of any manuscript,
-dataset, gene, treatment, or directory convention.
-
-## Design principles
-
-- Inputs and outputs are explicit YAML fields.
-- Stable region/sample identifiers are validated before data are aligned.
-- Statistical pairing is never inferred from row order.
-- Plot-only filtering is kept separate from statistical filtering.
-- Transformations and standardization are recorded, not hidden.
-- Every command writes a JSON manifest containing its configuration, command,
-  software versions, input paths and hashes, and output paths.
-- `--dry-run` prints normalized planned work without generating outputs.
-- PDF and SVG outputs retain editable vector text and axes. Dense heatmap cells
-  may be rasterized inside an otherwise vector PDF.
+assembly as used in the referenced publication.
 
 ## Installation in WSL
 
@@ -27,13 +13,6 @@ conda env create -f environment.yml
 conda activate as_mgr_2026
 python -m pip install -e .
 ```
-
-If an existing Python environment already contains the dependencies:
-
-```bash
-python -m pip install -e .
-```
-
 ## Commands
 
 | Command | Purpose |
@@ -84,7 +63,7 @@ PYTHONPATH=src python -m as_mgr.distribution_plot \
 1. Put immutable raw inputs outside the result directory.
 2. Convert raw counts or Cq values into documented analysis measurements.
 3. Quantify continuous tracks, call/recenter signal peaks, and score motifs as
-   required by the analysis design.
+   required.
 4. Aggregate regulatory links or test gene sets only after their universes and
    filters have been exported.
 5. Assemble an analysis-ready feature table through validated ID-based joins.
