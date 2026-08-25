@@ -1,0 +1,4 @@
+sets:
+  - {label: group 1, input: examples/data/regions.bed, id_column: 3}
+  - {label: linked enhancers, input: examples/data/links.tsv, id_column: enhancer_id}
+output: examples/results/overlap.pdf

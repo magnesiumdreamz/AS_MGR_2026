@@ -1,0 +1,11 @@
+tracks:
+  - name: replicate_1
+    bigwig: examples/data/condition_a.bw
+    scale: 1.1
+  - name: replicate_2
+    bigwig: examples/data/condition_b.bw
+    scale: 0.9
+operation: mean
+missing: zero
+bin_size_bp: 50
+output: examples/results/scaled_replicate_mean.bw

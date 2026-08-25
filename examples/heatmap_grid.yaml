@@ -1,0 +1,32 @@
+assays:
+  - matrix: examples/results/binding_matrix.npz
+    track: condition_a
+    label: Condition A
+    colormap: magma
+    vmin: 0
+    vmax: 1
+    gamma: 0.5
+    smooth_sigma: 0.7
+    adaptive_binning:
+      center_bins: 8
+      outer_bin_bp: 200
+  - matrix: examples/results/binding_matrix.npz
+    track: condition_b
+    label: Condition B
+    colormap: magma
+    vmin: 0
+    vmax: 1
+    gamma: 0.5
+    smooth_sigma: 0.7
+group_order: [group_1, group_2]
+group_labels:
+  group_1: Group 1
+  group_2: Group 2
+order_groups_by:
+  table: examples/data/region_annotations.tsv
+  region_id_column: region_id
+  value_column: response
+  statistic: median
+  descending: true
+title: Aligned signal heatmaps
+output: examples/results/heatmaps.pdf

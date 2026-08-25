@@ -1,0 +1,8 @@
+input: examples/data/qpcr_ct.tsv
+mode: delta_delta_ct
+target_ct_column: target_ct
+reference_ct_column: reference_ct
+group_column: group
+calibrator_group: reference
+id_columns: [sample, group]
+output: examples/results/qpcr_relative_expression.tsv

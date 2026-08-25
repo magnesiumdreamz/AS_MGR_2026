@@ -1,0 +1,13 @@
+engine: rotation
+expression_matrix: examples/data/log_expression.tsv
+sample_sheet: examples/data/sample_sheet.tsv
+sample_column: sample_id
+condition_column: group
+gene_column: Geneid
+gene_sets: examples/data/rotation_gene_sets.tsv
+set_column: set
+membership_gene_column: gene
+contrasts:
+  perturbed_vs_reference: perturbed-reference
+rotation_method: fry
+output_prefix: examples/results/gene_sets_rotation

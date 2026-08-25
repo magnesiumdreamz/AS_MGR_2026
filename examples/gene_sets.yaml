@@ -1,0 +1,9 @@
+engine: summary
+input: examples/data/gene_responses.tsv
+gene_column: gene
+responses: [response_a, response_b]
+gene_sets: examples/data/gene_sets.tsv
+set_column: set
+membership_gene_column: gene
+bootstrap_iterations: 200
+output_prefix: examples/results/gene_sets

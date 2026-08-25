@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "as-mgr-analysis-tools"
+version = "0.3.0"
+description = "General-purpose, auditable genomics analysis and publication plotting tools"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "matplotlib>=3.8",
+  "networkx>=3.2",
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "pyBigWig>=0.3.22",
+  "PyMuPDF>=1.24",
+  "PyYAML>=6.0",
+  "pyfaidx>=0.8",
+  "scikit-learn>=1.4",
+  "scipy>=1.12",
+  "statsmodels>=0.14",
+]
+
+[project.scripts]
+as-build-signal-matrix = "as_mgr.signal_matrix:main"
+as-plot-heatmaps = "as_mgr.heatmap_grid:main"
+as-plot-profiles = "as_mgr.signal_profiles:main"
+as-plot-distributions = "as_mgr.distribution_plot:main"
+as-fit-linear-model = "as_mgr.linear_model:main"
+as-plot-association = "as_mgr.association_plot:main"
+as-plot-prevalence = "as_mgr.prevalence_plot:main"
+as-assemble-panels = "as_mgr.panel_assembly:main"
+as-analyze-counts = "as_mgr.count_analysis:main"
+as-score-motifs = "as_mgr.motif_scoring:main"
+as-call-signal-peaks = "as_mgr.signal_peak_calling:main"
+as-build-feature-table = "as_mgr.feature_table:main"
+as-transform-bigwigs = "as_mgr.bigwig_transform:main"
+as-transform-qpcr = "as_mgr.qpcr_transform:main"
+as-aggregate-regulatory-links = "as_mgr.regulatory_links:main"
+as-fit-elastic-net = "as_mgr.elastic_net:main"
+as-analyze-gene-sets = "as_mgr.gene_sets:main"
+as-plot-genome-tracks = "as_mgr.genome_tracks:main"
+as-plot-protein-map = "as_mgr.protein_map:main"
+as-plot-interaction-map = "as_mgr.interaction_map:main"
+as-plot-feature-matrix = "as_mgr.feature_matrix:main"
+as-plot-proteomics-network = "as_mgr.proteomics_network:main"
+as-calibrate-signal = "as_mgr.signal_calibration:main"
+as-plot-overlap = "as_mgr.overlap_plot:main"
+as-run-motif-enrichment = "as_mgr.motif_enrichment:main"
+as-plot-running-enrichment = "as_mgr.running_enrichment:main"
+
+[tool.setuptools.package-data]
+as_mgr = ["r/*.R"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

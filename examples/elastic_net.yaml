@@ -1,0 +1,11 @@
+input: examples/data/model_table.tsv
+outcome: response
+predictors: [feature_a, feature_b]
+covariates: [baseline_signal]
+transformations:
+  feature_a: log2p1
+  baseline_signal: log2p1
+folds: 5
+repeats: 2
+inner_folds: 3
+output_prefix: examples/results/elastic_net

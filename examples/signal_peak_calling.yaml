@@ -1,0 +1,14 @@
+matrix: examples/results/binding_matrix.npz
+rows: examples/results/binding_matrix.rows.tsv
+anchor_table: examples/results/binding_matrix.anchors.tsv
+track: condition_a
+search_radius_bp: 300
+peak_window_bp: 100
+background_inner_bp: 1000
+background_outer_bp: 1500
+background: global
+background_trim_fraction: 0.05
+call_method: fold_change
+min_fold_enrichment: 3
+minimum_signal: 0.05
+output_prefix: examples/results/condition_a_peaks

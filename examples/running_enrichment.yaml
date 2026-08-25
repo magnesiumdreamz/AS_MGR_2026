@@ -1,0 +1,8 @@
+input: examples/data/gene_responses.tsv
+id_column: gene
+score_column: response_a
+gene_sets: examples/data/gene_sets.tsv
+set_column: set
+membership_gene_column: gene
+permutations: 200
+output_prefix: examples/results/running_enrichment

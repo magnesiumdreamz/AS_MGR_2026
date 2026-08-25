@@ -1,0 +1,13 @@
+input: examples/data/region_annotations.tsv
+x: feature_a
+y: response
+transform_x: log2p1
+bootstrap_iterations: 1000
+seed: 11
+point_alpha: 0.25
+point_color: "#7AA6B1"
+line_color: "#9D3550"
+xlabel: log2(feature A + 1)
+ylabel: Response
+title: Continuous feature association
+output: examples/results/association.pdf

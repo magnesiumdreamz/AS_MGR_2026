@@ -1,0 +1,4 @@
+foreground_bed: examples/data/regions.bed
+background_bed: examples/data/regions.bed
+genome: hg38
+output_directory: examples/results/motif_enrichment

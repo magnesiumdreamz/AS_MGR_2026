@@ -1,0 +1,21 @@
+input: examples/data/model_table.tsv
+outcome: response
+covariates: [baseline_signal]
+predictors: [feature_a, feature_b]
+transformations:
+  baseline_signal: log2p1
+  feature_a: log2p1
+  feature_b: none
+standardize: [baseline_signal, feature_a, feature_b]
+interactions: []
+plot_terms: [feature_a, feature_b]
+labels:
+  feature_a: Feature A
+  feature_b: Feature B
+cv:
+  folds: 5
+  repeats: 10
+  seed: 7
+title: Baseline-adjusted feature model
+xlabel: Response per predictor SD
+output_prefix: examples/results/feature_model

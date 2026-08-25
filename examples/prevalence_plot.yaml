@@ -1,0 +1,12 @@
+input: examples/data/region_annotations.tsv
+category_column: category
+include_categories: [group_1, group_2]
+labels:
+  group_1: Group 1
+  group_2: Group 2
+colors:
+  group_1: "#A8CDD6"
+  group_2: "#E5E7E8"
+kind: horizontal_bar
+title: Category prevalence
+output: examples/results/prevalence.pdf

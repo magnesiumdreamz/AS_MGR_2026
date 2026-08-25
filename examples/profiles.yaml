@@ -1,0 +1,14 @@
+matrix: examples/results/binding_matrix.npz
+output: examples/results/profiles.pdf
+groups: [group_1, group_2]
+tracks: [condition_a, condition_b]
+estimator: winsorized_mean
+tail_fraction: 0.05
+smoothing:
+  method: gaussian
+  sigma: 1.0
+colors:
+  condition_a: "#356E7F"
+  condition_b: "#9D3550"
+xlabel: Distance from selected anchor (bp)
+ylabel: Normalized signal

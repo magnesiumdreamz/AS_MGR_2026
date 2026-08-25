@@ -1,0 +1,23 @@
+input: examples/data/measurements.tsv
+group_column: condition
+value_column: response
+pair_id: region_id
+order: [reference, perturbed]
+labels:
+  reference: Reference
+  perturbed: Perturbed
+colors:
+  reference: "#356E7F"
+  perturbed: "#9D3550"
+kind: violin
+comparisons:
+  - first: reference
+    second: perturbed
+    test: wilcoxon
+p_adjust: bh
+plot_filter:
+  lower_quantile: 0.025
+  upper_quantile: 0.975
+title: Paired response distribution
+ylabel: Response
+output: examples/results/distribution.pdf

@@ -1,0 +1,7 @@
+input: examples/data/selected_features.tsv
+row_label: gene
+order_by: motif
+blocks:
+  - {title: Architecture, columns: [motif, occupancy], labels: [Motif, Occ.], cmap: Blues, limits: [-2, 2]}
+  - {title: Response, columns: [observed], labels: [Observed], cmap: RdBu_r, limits: [-2, 2]}
+output: examples/results/feature_matrix.pdf

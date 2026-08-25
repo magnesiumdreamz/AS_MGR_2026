@@ -1,0 +1,10 @@
+input: examples/data/proteomics.tsv
+protein_column: protein
+x: enrichment
+y: significance
+category_column: category
+colors: {complex_1: '#557F8D', complex_2: '#A44D68', other: '#A7ADB0'}
+label_proteins: [protein_1, protein_5, protein_9]
+edges: examples/data/network_edges.tsv
+minimum_edge_score: 600
+output_prefix: examples/results/proteomics_network

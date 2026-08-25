@@ -1,0 +1,6 @@
+input: examples/data/signal_counts.tsv
+id_columns: [region_id]
+sample_columns: [sample_1, sample_2, sample_3]
+method: upper_quartile
+minimum_nonzero_samples: 1
+output_prefix: examples/results/signal_calibration

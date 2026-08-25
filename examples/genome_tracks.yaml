@@ -1,0 +1,8 @@
+regions:
+  - {chrom: chr1, start: 3500, end: 6500, label: example locus}
+tracks:
+  - {path: examples/data/condition_a.bw, label: condition A, color: '#356E7F', scale_group: assay}
+  - {path: examples/data/condition_b.bw, label: condition B, color: '#B24C63', scale_group: assay}
+features: examples/data/features.bed
+markers: examples/data/markers.bed
+output: examples/results/genome_tracks.pdf

@@ -1,0 +1,21 @@
+name: as_mgr_2026
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - matplotlib
+  - networkx
+  - numpy
+  - pandas
+  - pybigwig
+  - pyfaidx
+  - pymupdf
+  - pyyaml
+  - scikit-learn
+  - scipy
+  - statsmodels
+  - pytest
+  - r-base
+  - r-yaml
+  - bioconductor-edger
+  - bioconductor-limma

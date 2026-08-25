@@ -1,0 +1,13 @@
+input: examples/data/featurecounts.tsv
+sample_sheet: examples/data/sample_sheet.tsv
+metadata_columns: 6
+normalization: TMMwsp
+filter:
+  method: filter_by_expr
+  min_count: 5
+robust: true
+contrasts:
+  - name: perturbed_vs_reference
+    numerator: perturbed
+    denominator: reference
+output_prefix: examples/results/count_analysis

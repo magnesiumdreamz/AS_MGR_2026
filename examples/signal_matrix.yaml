@@ -1,0 +1,25 @@
+regions: examples/data/regions.bed
+region_name_column: 3
+group_column: 4
+tracks:
+  - name: condition_a
+    bigwig: examples/data/condition_a.bw
+  - name: condition_b
+    bigwig: examples/data/condition_b.bw
+anchor_mode: max
+search_radius_bp: 250
+rolling_window_bp: 100
+search_bin_bp: 10
+matrix_radius_bp: 2000
+matrix_bin_bp: 50
+missing_value: zero
+summaries:
+  - name: condition_a_center_600bp_mean
+    track: condition_a
+    statistic: mean
+    window_radius_bp: 300
+  - name: condition_b_center_600bp_mean
+    track: condition_b
+    statistic: mean
+    window_radius_bp: 300
+output_prefix: examples/results/binding_matrix

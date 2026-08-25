@@ -1,0 +1,25 @@
+output: examples/results/assembled_example.pdf
+page:
+  width_mm: 180
+  height_mm: 120
+  margin_mm: 6
+  gap_mm: 4
+  label_band_mm: 5
+  label_font_size: 10
+rows:
+  - height_weight: 1
+    panels:
+      - label: A
+        pdf: examples/results/distribution.pdf
+        width_weight: 1
+      - label: B
+        pdf: examples/results/feature_model.coefficients.pdf
+        width_weight: 1
+  - height_weight: 1
+    panels:
+      - label: C
+        pdf: examples/results/association.pdf
+        width_weight: 1
+      - label: D
+        pdf: examples/results/prevalence.pdf
+        width_weight: 1

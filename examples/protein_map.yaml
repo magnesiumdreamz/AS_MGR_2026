@@ -1,0 +1,15 @@
+fasta: examples/data/protein.fa
+protein_name: Synthetic protein
+disorder: {input: examples/data/disorder.tsv, position_column: position, value_column: score}
+domains:
+  - {start: 1, end: 70, label: N-terminal, color: '#7A9EAA'}
+  - {start: 71, end: 145, label: central, color: '#B58998'}
+  - {start: 146, end: 200, label: C-terminal, color: '#A89672'}
+deletions:
+  - {start: 1, end: 55, label: deletion}
+substitutions:
+  - {position: 90, label: Y-to-A}
+composition_interval: [1, 70]
+highlight_residues: [Y, M, N]
+residue_colors: {Y: '#B24C63', M: '#5D8390', N: '#7B6AA0'}
+output_prefix: examples/results/protein_map

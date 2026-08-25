@@ -1,0 +1,20 @@
+regions: examples/data/regions.bed
+region_name_column: 3
+genome_fasta: examples/data/synthetic.fa
+background: [0.25, 0.25, 0.25, 0.25]
+anchor_motif:
+  name: anchor_family
+  path: examples/data/anchor.motif
+  search_radius_bp: 50
+  shift: 0
+motifs:
+  - name: anchor_family
+    path: examples/data/anchor.motif
+    shift: 0
+  - name: target_family
+    path: examples/data/target.motif
+    shift: 0
+    threshold: 6
+scoring_radius_bp: 75
+seed: 19
+output_prefix: examples/results/motif_architecture

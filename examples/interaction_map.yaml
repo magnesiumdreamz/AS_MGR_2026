@@ -1,0 +1,9 @@
+input: examples/data/interaction.tsv
+reference: examples/data/interaction_reference.tsv
+row_domains:
+  - {start: 1, end: 20, label: row N}
+  - {start: 21, end: 40, label: row C}
+column_domains:
+  - {start: 1, end: 25, label: column N}
+  - {start: 26, end: 50, label: column C}
+output_prefix: examples/results/interaction_map

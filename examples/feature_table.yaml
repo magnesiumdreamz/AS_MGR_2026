@@ -1,0 +1,33 @@
+base:
+  table: examples/data/region_annotations.tsv
+  id_columns: [region_id]
+joins:
+  - table: examples/results/motif_architecture.scores.tsv
+    base_on: [region_id]
+    table_on: [region_id]
+    columns: [anchor_family_cumulative_load, target_family_cumulative_load]
+    validate: one_to_one
+    how: inner
+  - table: examples/results/condition_a_peaks.metrics.tsv
+    base_on: [region_id]
+    table_on: [region_id]
+    columns: [peak_signal, peak_positive]
+    validate: one_to_one
+derived:
+  - name: target_load_log2p1
+    operation: log2p1
+    source: target_family_cumulative_load
+  - name: target_by_peak
+    operation: product
+    columns: [target_load_log2p1, peak_signal]
+  - name: signal_class
+    operation: two_means_class
+    source: peak_signal
+    transform: log2p1
+    high_label: strong
+    low_label: weak
+filters:
+  - column: peak_signal
+    operator: ge
+    value: 0
+output: examples/results/analysis_feature_table.tsv

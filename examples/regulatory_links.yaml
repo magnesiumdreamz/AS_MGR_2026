@@ -1,0 +1,9 @@
+links: examples/data/links.tsv
+enhancers: examples/data/enhancer_values.tsv
+enhancer_id: enhancer_id
+gene_id: gene
+enhancer_table_id: enhancer_id
+weight: link_weight
+values: [enhancer_response, occupancy]
+method: weighted_mean
+output_prefix: examples/results/regulatory_links
